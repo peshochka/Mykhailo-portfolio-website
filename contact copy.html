@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Mykhailo Karmanov</title>
+  <meta name="description" content="Get in touch with Mykhailo Karmanov about work, collaborations or opportunities.">
+  <meta name="author" content="Mykhailo Karmanov">
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Mykhailo Karmanov<span>.</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="dropdown">
+          <div class="dropdown-top">
+            <a href="portfolio.html" class="nav-link">Portfolio</a>
+            <button type="button" class="dropdown-toggle" aria-label="Show portfolio projects" aria-haspopup="true" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          </div>
+          <div class="dropdown-menu">
+            <ul>
+              <li><a href="podcast.html">Podcast</a></li>
+              <li><a href="email-campaign.html">Email Campaign</a></li>
+              <li><a href="featured.html">Featured Project</a></li>
+            </ul>
+          </div>
+        </div>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button type="button" id="menu-btn" class="menu-btn" aria-label="Open menu" aria-expanded="false"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <div class="mobile-sub">
+        <a href="podcast.html">Podcast</a>
+        <a href="email-campaign.html">Email Campaign</a>
+        <a href="featured.html">Featured Project</a>
+      </div>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+  <main class="container contact-page">
+    <div>
+      <h1>Contact</h1>
+      <p class="lead">Connect with me to see if we can build the world together!</p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <div>
+            <p class="label">LinkedIn</p>
+            <a href="https://www.linkedin.com/in/mkarmanov/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mkarmanov/</a>
+            <svg class="smiley" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><rect x="27.5" y="29" width="9" height="17" rx="4.5"/><rect x="63.5" y="29" width="9" height="17" rx="4.5"/><path d="M41 65 C50 74 64 71 72 55"/></svg>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <form id="contact-form" class="card contact-form">
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-lg btn-primary">Send message</button>
+    </form>
+  </main>
+  <div id="toast" class="toast" role="status">Thanks! Your message has been sent.</div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Mykhailo Karmanov</p>
+        <p class="footer-sub">ePortfolio · IADT · Content Development + Creation</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/mkarmanov/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="mailto:karmanovmihail1021@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="podcast.html">Podcast</a>
+        <a href="email-campaign.html">Email Campaign</a>
+        <a href="featured.html">Featured Project</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Mykhailo Karmanov</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
